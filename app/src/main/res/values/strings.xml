@@ -1,0 +1,3 @@
+<resources>
+    <string name="service_desc">Takes screenshots silently (floating button or Volume Up + Down) and saves them to Pictures/Screenshots. It does not read or store anything on your screen.</string>
+</resources>
